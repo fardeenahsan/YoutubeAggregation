@@ -3,9 +3,10 @@
 A full-stack application for analyzing public comments from a YouTube channel across two date ranges. It retrieves comments through the YouTube Data API, classifies sentiment with Cardiff NLP's RoBERTa model, extracts recurring keyword themes, and presents the results in an interactive dashboard.
 
 > **Project owner / maintainer:** Muhammad Fardeen Ahsan ([`@fardeenahsan`](https://github.com/fardeenahsan))  
+> **Implementation branch:** [`feature/full-stack-implementation`](https://github.com/fardeenahsan/YoutubeAggregation/tree/feature/full-stack-implementation)  
 > **Mentor review documentation:** [`mentor-review-ready`](https://github.com/fardeenahsan/YoutubeAggregation/tree/mentor-review-ready)
 
-The repository's default `main` branch contains the complete application source code and project documentation.
+The repository's default `main` branch contains this project overview. The application source code currently lives in the implementation branch linked above.
 
 ## What it does
 
@@ -73,7 +74,7 @@ User selects channel + two date ranges
 
 ## Repository structure
 
-The source tree is available directly in this repository.
+The source tree is maintained in the [implementation branch](https://github.com/fardeenahsan/YoutubeAggregation/tree/feature/full-stack-implementation).
 
 ```text
 .
@@ -89,7 +90,7 @@ The source tree is available directly in this repository.
 
 ## Run locally
 
-For additional setup details, see the [backend README](backend/README.md) and [frontend README](frontend/README.md).
+For the complete, branch-matched setup instructions, see the [implementation branch README](https://github.com/fardeenahsan/YoutubeAggregation/blob/feature/full-stack-implementation/README.md), [backend README](https://github.com/fardeenahsan/YoutubeAggregation/blob/feature/full-stack-implementation/backend/README.md), and [frontend README](https://github.com/fardeenahsan/YoutubeAggregation/blob/feature/full-stack-implementation/frontend/README.md).
 
 ### Requirements
 
@@ -100,7 +101,7 @@ For additional setup details, see the [backend README](backend/README.md) and [f
 
 ### 1. Start the backend
 
-From the repository root, run:
+From the repository root, switch to the implementation branch, then:
 
 ```powershell
 cd backend
